@@ -219,7 +219,8 @@ async function main() {
   for (const r of rows) lines.push(`- ${r.scheduled ? `SCHEDULED ${r.scheduled}` : 'DRAFT'} | ${r.title} | post ${r.post_id} | score ${r.score ?? '?'} | ${r.words ?? '?'} words${r.problems.length ? ' | held: ' + r.problems.join(' / ') : ''}`);
   for (const r of results.filter(x => !x.post_id)) lines.push(`- NOT CREATED | ${r.keyword} | ${r.reason || r.error || r.status}`);
   fs.mkdirSync(path.join(ROOT, 'reports'), { recursive: true });
-  fs.writeFileSync(path.join(ROOT, 'reports', `${today}.md`), lines.join('\n') + '\n');
+  // Only a run that created posts marks the day as done; a failed attempt (quota, outage) must not stop the later hourly retries
+  fs.writeFileSync(path.join(ROOT, 'reports', made.length ? `${today}.md` : `${today}-failed-attempt.md`), lines.join('\n') + '\n');
   if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, lines.join('\n') + '\n');
   console.log('\n' + lines.join('\n'));
   if (!made.length) throw new Error('no posts were created');
