@@ -1,0 +1,877 @@
+{
+ "at": "2026-11-29T16:39:29.204Z",
+ "undo": "POST /wp-json/wp/v2/posts/<id> {\"status\":\"publish\"} for each id",
+ "done": [
+  {
+   "id": 1639,
+   "title": "AMD graphics card price hike may impact India market soon",
+   "previous_status": "publish",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1681,
+   "title": "AMD graphics cards price in India: Trends and insights for 2026",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1684,
+   "title": "Graphics card deals India: Save big on your next upgrade",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1658,
+   "title": "Apple iPad mini India launch features OLED display and A20 Pro",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1669,
+   "title": "Apple software revenue India reaches ₹650 crore in FY26",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1719,
+   "title": "Nvidia RTX 5070 Ti deals India: discounts on gaming PCs",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1726,
+   "title": "RTX 5080 price in India may rise as US prices near $2,000",
+   "previous_status": "publish",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1734,
+   "title": "Apple launches its first MacBook Pro touchscreen in India",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1722,
+   "title": "Nvidia graphics card price trends in India show volatility",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1823,
+   "title": "AMD GPU price increase in India expected next month",
+   "previous_status": "publish",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1781,
+   "title": "Apple iMac M6 India launched with enhanced features and pricing",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1762,
+   "title": "Wobble Speed 5G launch India teaser hints at price and specs",
+   "previous_status": "publish",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1803,
+   "title": "iOS 27.2 update issues: 71% of users in India report problems",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1795,
+   "title": "Tesla Model Y Halloween mode is now available in India",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1769,
+   "title": "Android 17 updates India: Latest on QPR3 Beta and More",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1738,
+   "title": "Android Auto new features enhance your driving experience",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1715,
+   "title": "Google Pixel 11 missed call bug raises concerns among users",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1712,
+   "title": "Tesla India profit revenue reaches ₹247 crore in FY26",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1654,
+   "title": "Tesla Model Y India sales report shows impressive growth",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1673,
+   "title": "Google Pixel 10a price and features: A budget-friendly choice",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1662,
+   "title": "Redmi K100 launch in India: Specs and features revealed",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1677,
+   "title": "OnePlus 15 ColorOS update brings Android 17, ends OxygenOS",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1666,
+   "title": "Vivo OriginOS 7 rollout India: AI upgrades and features",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1624,
+   "title": "iPhone Duo problems: cracked screens and early durability issues",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1450,
+   "title": "Samsung Galaxy F70 5G launch in India: Key details revealed",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1438,
+   "title": "AMD Radeon RX 9070 XT features and performance insights",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1525,
+   "title": "Google Pixel 11 features India: Improved usability and pricing",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1430,
+   "title": "Nvidia RTX 5090 price in India: Current market situation",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1529,
+   "title": "Galax rtx 5080 launch features dual connectors for enthusiasts",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1442,
+   "title": "Intel Arc GPU launch in India: ASUS introduces Arc Pro B70",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1505,
+   "title": "iPhone duo purchase limit India: Apple caps orders to 2 units",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1489,
+   "title": "AMD FSR 4.1 features enhance performance for RX 6000 GPUs",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1517,
+   "title": "AMD FSR 4.1 release enhances performance for Radeon GPUs",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1513,
+   "title": "Nvidia DLSS 4.5 features boost performance in gaming",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1481,
+   "title": "Google Pixel 10 price drop makes it a great buy in India",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1581,
+   "title": "Google Pixel Watch 5 deals: Save $100 on the LTE model",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1549,
+   "title": "Nintendo Switch 2 price India: Early Black Friday Deals Arrive",
+   "previous_status": "publish",
+   "reason": "gaming news rewrite (off-niche)"
+  },
+  {
+   "id": 1545,
+   "title": "Nvidia RTX 5080 price increase linked to new 24 GB model",
+   "previous_status": "publish",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1585,
+   "title": "One UI 9 update rollout begins for Galaxy devices in India",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1509,
+   "title": "Google Pixel 11 discounts in India make it more appealing",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1474,
+   "title": "One UI 9 update features: What's new for Galaxy users?",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1454,
+   "title": "Tesla Model Y performance boost enhances acceleration in India",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1446,
+   "title": "iPhone 18 price in India may exceed ₹1 lakh at launch",
+   "previous_status": "publish",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1402,
+   "title": "Tesla Roadster India booking opens with three trims available",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1427,
+   "title": "Android 17 update rolling out for Samsung devices in India",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1384,
+   "title": "Tesla Roadster 2026 reveal shows redesigned model with thrusters",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1362,
+   "title": "Oppo F35 5G price and specs comparison with F35 Pro",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1358,
+   "title": "AirPods Pro 3 price in India: current and launch details",
+   "previous_status": "publish",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1315,
+   "title": "WhatsApp not working on this phone? Here’s what to know",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1259,
+   "title": "Made in India smartphone plans are shaping up for 2028",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1251,
+   "title": "Realme P4s Lite price in India: Launch details and specs",
+   "previous_status": "publish",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1287,
+   "title": "OnePlus 16R price in India: What to expect from leaks",
+   "previous_status": "publish",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1255,
+   "title": "One UI 9 update list: What Samsung has rolled out so far",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1216,
+   "title": "Smartphone price hike in India: What to expect in 2026",
+   "previous_status": "publish",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1208,
+   "title": "Oppo Find X10 Pro Max price in India: what we know so far",
+   "previous_status": "publish",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1174,
+   "title": "iOS 27 release date in India: what's new and supported devices",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1178,
+   "title": "GTA 6 price in India and release details for gamers",
+   "previous_status": "publish",
+   "reason": "gaming news rewrite (off-niche)"
+  },
+  {
+   "id": 1163,
+   "title": "Oppo F35 Pro price and specifications revealed in India launch",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 1018,
+   "title": "Samsung flagship tablets launch with AMOLED screens and more",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 998,
+   "title": "NVIDIA RTX Spark: New Laptop and DGX Options Launching Soon",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 990,
+   "title": "Windows 11 ram consumption: what's driving the high usage?",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 986,
+   "title": "Jio 5G hotspot issues: Why it’s not working for users",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 738,
+   "title": "AI in India: Growth, Jobs and Challenges in 2026",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 698,
+   "title": "Redmi 17C 5G price in India and specifications details",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 694,
+   "title": "Samsung Galaxy A08 5G launches in India under ₹20,000",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 686,
+   "title": "Pixel 11 Pro XL price in India: what to expect",
+   "previous_status": "publish",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 706,
+   "title": "Samsung Galaxy A36 5G in India: Price and Availability Updates",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 682,
+   "title": "Samsung Galaxy A18 5G in India: Price and Launch Details",
+   "previous_status": "publish",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 676,
+   "title": "HMD Vibe 2 Pro 5G specifications in India revealed",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 659,
+   "title": "Redmi Note 17 Pro Max price in India and launch details",
+   "previous_status": "publish",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 672,
+   "title": "Poco C95 Pro specs in India: 7500mAh battery and more",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 637,
+   "title": "Samsung Galaxy M08 5G Launched in India with 6,000mAh Battery",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 651,
+   "title": "Oppo K14 Plus 5G launched in India with massive battery",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 647,
+   "title": "Galaxy S27 Ultra price in India: what's confirmed so far",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 641,
+   "title": "Galaxy S26 Ultra Price in India: What to Know Now",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 655,
+   "title": "Google Pixel 10 Pro in India: Availability and Pricing",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 577,
+   "title": "Budget Laptops for Students: Affordable Options for 2026",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 595,
+   "title": "Google Pixel 11 Pro in India: Availability and Price",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 593,
+   "title": "OnePlus 16 Price in India: What to Expect at Launch",
+   "previous_status": "publish",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 625,
+   "title": "Vivo V80 Price in India: Launch Expectations and More",
+   "previous_status": "publish",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 629,
+   "title": "iPhone 17 Pro in India: Price Drops and Deals",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 597,
+   "title": "iPhone 18 Pro Max in India: Pricing and Availability",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 589,
+   "title": "Nothing Phone (4a) Pro in India: Availability and Offers",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 591,
+   "title": "iQOO 16 India Launch: Date, Specs, and Features",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 519,
+   "title": "Why the Apple Watch Ultra 3 at ₹58,000 is a Smart Buy for Budget‑Conscious Developers",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  },
+  {
+   "id": 489,
+   "title": "iOS 27 Siri App in India: What You Need to Know About the New Home‑Screen Experience",
+   "previous_status": "publish",
+   "reason": "news/launch rewrite with no original data"
+  }
+ ],
+ "skipped": [
+  {
+   "id": 1853,
+   "status": "draft"
+  },
+  {
+   "id": 1832,
+   "status": "draft"
+  },
+  {
+   "id": 1635,
+   "status": "draft"
+  },
+  {
+   "id": 1620,
+   "status": "draft"
+  },
+  {
+   "id": 1750,
+   "status": "draft"
+  },
+  {
+   "id": 1746,
+   "status": "draft"
+  },
+  {
+   "id": 1827,
+   "status": "draft"
+  },
+  {
+   "id": 1787,
+   "status": "draft"
+  },
+  {
+   "id": 1819,
+   "status": "draft"
+  },
+  {
+   "id": 1811,
+   "status": "draft"
+  },
+  {
+   "id": 1807,
+   "status": "draft"
+  },
+  {
+   "id": 1799,
+   "status": "draft"
+  },
+  {
+   "id": 1773,
+   "status": "draft"
+  },
+  {
+   "id": 1777,
+   "status": "draft"
+  },
+  {
+   "id": 1742,
+   "status": "draft"
+  },
+  {
+   "id": 1730,
+   "status": "draft"
+  },
+  {
+   "id": 1708,
+   "status": "draft"
+  },
+  {
+   "id": 1688,
+   "status": "draft"
+  },
+  {
+   "id": 1643,
+   "status": "draft"
+  },
+  {
+   "id": 1616,
+   "status": "draft"
+  },
+  {
+   "id": 1533,
+   "status": "draft"
+  },
+  {
+   "id": 1521,
+   "status": "draft"
+  },
+  {
+   "id": 1497,
+   "status": "draft"
+  },
+  {
+   "id": 1612,
+   "status": "draft"
+  },
+  {
+   "id": 1485,
+   "status": "draft"
+  },
+  {
+   "id": 1600,
+   "status": "draft"
+  },
+  {
+   "id": 1573,
+   "status": "draft"
+  },
+  {
+   "id": 1553,
+   "status": "draft"
+  },
+  {
+   "id": 1608,
+   "status": "draft"
+  },
+  {
+   "id": 1557,
+   "status": "draft"
+  },
+  {
+   "id": 1577,
+   "status": "draft"
+  },
+  {
+   "id": 1537,
+   "status": "draft"
+  },
+  {
+   "id": 1501,
+   "status": "draft"
+  },
+  {
+   "id": 1493,
+   "status": "draft"
+  },
+  {
+   "id": 1462,
+   "status": "draft"
+  },
+  {
+   "id": 1466,
+   "status": "draft"
+  },
+  {
+   "id": 1434,
+   "status": "draft"
+  },
+  {
+   "id": 1389,
+   "status": "draft"
+  },
+  {
+   "id": 1350,
+   "status": "draft"
+  },
+  {
+   "id": 1354,
+   "status": "draft"
+  },
+  {
+   "id": 1333,
+   "status": "draft"
+  },
+  {
+   "id": 1311,
+   "status": "draft"
+  },
+  {
+   "id": 1321,
+   "status": "draft"
+  },
+  {
+   "id": 1307,
+   "status": "draft"
+  },
+  {
+   "id": 1325,
+   "status": "draft"
+  },
+  {
+   "id": 1329,
+   "status": "draft"
+  },
+  {
+   "id": 1303,
+   "status": "draft"
+  },
+  {
+   "id": 1299,
+   "status": "draft"
+  },
+  {
+   "id": 1271,
+   "status": "draft"
+  },
+  {
+   "id": 1275,
+   "status": "draft"
+  },
+  {
+   "id": 1279,
+   "status": "draft"
+  },
+  {
+   "id": 1263,
+   "status": "draft"
+  },
+  {
+   "id": 1228,
+   "status": "draft"
+  },
+  {
+   "id": 1240,
+   "status": "draft"
+  },
+  {
+   "id": 1236,
+   "status": "draft"
+  },
+  {
+   "id": 1232,
+   "status": "draft"
+  },
+  {
+   "id": 1212,
+   "status": "draft"
+  },
+  {
+   "id": 1189,
+   "status": "draft"
+  },
+  {
+   "id": 1193,
+   "status": "draft"
+  },
+  {
+   "id": 1181,
+   "status": "draft"
+  },
+  {
+   "id": 1185,
+   "status": "draft"
+  },
+  {
+   "id": 1170,
+   "status": "draft"
+  },
+  {
+   "id": 1030,
+   "status": "draft"
+  },
+  {
+   "id": 1014,
+   "status": "draft"
+  },
+  {
+   "id": 1022,
+   "status": "draft"
+  },
+  {
+   "id": 1026,
+   "status": "draft"
+  },
+  {
+   "id": 962,
+   "status": "draft"
+  },
+  {
+   "id": 970,
+   "status": "draft"
+  },
+  {
+   "id": 974,
+   "status": "draft"
+  },
+  {
+   "id": 806,
+   "status": "draft"
+  },
+  {
+   "id": 810,
+   "status": "draft"
+  },
+  {
+   "id": 814,
+   "status": "draft"
+  },
+  {
+   "id": 802,
+   "status": "draft"
+  },
+  {
+   "id": 778,
+   "status": "draft"
+  },
+  {
+   "id": 782,
+   "status": "draft"
+  },
+  {
+   "id": 786,
+   "status": "draft"
+  },
+  {
+   "id": 790,
+   "status": "draft"
+  },
+  {
+   "id": 798,
+   "status": "draft"
+  },
+  {
+   "id": 754,
+   "status": "draft"
+  },
+  {
+   "id": 746,
+   "status": "draft"
+  },
+  {
+   "id": 734,
+   "status": "draft"
+  },
+  {
+   "id": 726,
+   "status": "draft"
+  },
+  {
+   "id": 714,
+   "status": "draft"
+  },
+  {
+   "id": 722,
+   "status": "draft"
+  },
+  {
+   "id": 718,
+   "status": "draft"
+  },
+  {
+   "id": 710,
+   "status": "draft"
+  },
+  {
+   "id": 690,
+   "status": "draft"
+  },
+  {
+   "id": 633,
+   "status": "draft"
+  }
+ ],
+ "failed": []
+}
