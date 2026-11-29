@@ -1,0 +1,637 @@
+{
+ "at": "2026-11-29T16:29:40.339Z",
+ "undo": "POST /wp-json/wp/v2/posts/<id> {\"status\":\"publish\"} for each id",
+ "done": [
+  {
+   "id": 1853,
+   "title": "Intel Arc B580 price surge hits US retailers hard",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1836,
+   "title": "Flipkart black friday sale live with phone deals",
+   "previous_status": "publish",
+   "verdict": "EXPIRED",
+   "reason": "sale/event post — update with live prices or delete"
+  },
+  {
+   "id": 1842,
+   "title": "iPhone 17 Pro Black Friday deal drops price below Rs 80,000",
+   "previous_status": "publish",
+   "verdict": "EXPIRED",
+   "reason": "sale/event post — update with live prices or delete"
+  },
+  {
+   "id": 1832,
+   "title": "Karbonn Rebel Pro launch set for November 2 in India",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1635,
+   "title": "NVIDIA RTX 30 AI performance boost unlocked by modders",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1620,
+   "title": "Oppo Reno 17 launch expected soon with impressive specs",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1750,
+   "title": "VinFast electric SUV India launch expected with VF5 model",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1746,
+   "title": "ASUS Zenbook 14 India launch set for November 5, 2026",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1827,
+   "title": "GPU performance unlock tools enhance NVIDIA graphics cards",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1787,
+   "title": "Nvidia hotfix driver issues: fixes for RTX 50 series problems",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1819,
+   "title": "Google Pixel 11 Pro Fold preorder now available in India",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1811,
+   "title": "Upcoming smartphones November 2026: key launches in India",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1807,
+   "title": "Steam games android: How to play PC titles on mobile",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "gaming news rewrite (off-niche)"
+  },
+  {
+   "id": 1799,
+   "title": "iPhone Air 2 leaks reveal dual 48MP cameras and more",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1773,
+   "title": "iPhone 18e specifications leaks reveal A20 chip and more",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1777,
+   "title": "Hyundai electric vehicle India: Ioniq P launch expected soon",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1742,
+   "title": "Xbox Series X vs PS5: Which console is better for gamers?",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "gaming news rewrite (off-niche)"
+  },
+  {
+   "id": 1730,
+   "title": "Vivo X500 series launch India expected by November-end",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1708,
+   "title": "BGMI tournament India: BMIC 2026 features Alan Walker",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "gaming news rewrite (off-niche)"
+  },
+  {
+   "id": 1688,
+   "title": "Steam down issues affecting gamers in India today",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "gaming news rewrite (off-niche)"
+  },
+  {
+   "id": 1643,
+   "title": "Xbox game releases: Exciting upcoming titles for gamers",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "gaming news rewrite (off-niche)"
+  },
+  {
+   "id": 1616,
+   "title": "Infinix GT 50 Pro launch details for India revealed",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1533,
+   "title": "Nintendo Switch 2 jailbreak surfaces with software-only exploit",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "gaming news rewrite (off-niche)"
+  },
+  {
+   "id": 1521,
+   "title": "GTA 6 pre orders India hit $630 million globally, local details",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "gaming news rewrite (off-niche)"
+  },
+  {
+   "id": 1497,
+   "title": "Nintendo Switch 2 launch: Exciting games and pre-orders ahead",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "gaming news rewrite (off-niche)"
+  },
+  {
+   "id": 1612,
+   "title": "Explore the best co-op games 2026 for thrilling gameplay",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "gaming news rewrite (off-niche)"
+  },
+  {
+   "id": 1485,
+   "title": "Nvidia RTX 6060 release date likely delayed to 2029",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1600,
+   "title": "NVIDIA RTX 30 series unlock mod boosts performance significantly",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1573,
+   "title": "GTA 6 preorders India: What to know before release",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "gaming news rewrite (off-niche)"
+  },
+  {
+   "id": 1553,
+   "title": "GTA 6 release date India set for November 18, 2026",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "gaming news rewrite (off-niche)"
+  },
+  {
+   "id": 1608,
+   "title": "Steam personal calendar feature enhances game recommendations",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "gaming news rewrite (off-niche)"
+  },
+  {
+   "id": 1557,
+   "title": "BGMI Survivor League India attracts top creators, ₹70 Lakh prize",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "gaming news rewrite (off-niche)"
+  },
+  {
+   "id": 1577,
+   "title": "Epic Games funding India with ₹47 lakh for AI game development",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "off-niche general news rewrite"
+  },
+  {
+   "id": 1537,
+   "title": "BGMI Air launch India: Exciting features for gamers",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "gaming news rewrite (off-niche)"
+  },
+  {
+   "id": 1501,
+   "title": "Oppo Find X10 launch India expected tomorrow with key specs",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1493,
+   "title": "Krafton launches Battlin for BGMI grassroots esports in India",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "gaming news rewrite (off-niche)"
+  },
+  {
+   "id": 1462,
+   "title": "iPhone Duo India launch: Pre-orders sell out in minutes",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1466,
+   "title": "OnePlus 16 specifications and launch details for India",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1434,
+   "title": "BGMI Air launch details: 10 million pre-registrations and more",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "gaming news rewrite (off-niche)"
+  },
+  {
+   "id": 1389,
+   "title": "Samsung Galaxy F70 launch confirmed for India on October 18",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1350,
+   "title": "Galaxy S27 leaks reveal potential features and pricing",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1354,
+   "title": "RTX 5090 discontinued: what reports say about Nvidia's plans",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1333,
+   "title": "Starlink rejected in India? What really happened in October 2026",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "off-niche general news rewrite"
+  },
+  {
+   "id": 1311,
+   "title": "Jio satellite internet plans: 1,600 satellites announced",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "off-niche general news rewrite"
+  },
+  {
+   "id": 1321,
+   "title": "ColorOS 17 launch date in India set for October 13, 2026",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1307,
+   "title": "Aadhaar name change rules updated by UIDAI on September 18",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "off-niche general news rewrite"
+  },
+  {
+   "id": 1325,
+   "title": "Motorola Signature 27 India launch confirmed, details emerge",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1329,
+   "title": "JioHotstar subscription plans for cricket fans during T20Is",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "off-niche general news rewrite"
+  },
+  {
+   "id": 1303,
+   "title": "Airtel postpaid plan 499 details and new benefits explained",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "off-niche general news rewrite"
+  },
+  {
+   "id": 1299,
+   "title": "UPI MDR charges delayed: What you need to know now",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "off-niche general news rewrite"
+  },
+  {
+   "id": 1271,
+   "title": "SpaceX Nvidia chips financing report raises questions",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "off-niche general news rewrite"
+  },
+  {
+   "id": 1275,
+   "title": "Wikimedia says OpenAI agents were active on Wikipedia",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "off-niche general news rewrite"
+  },
+  {
+   "id": 1279,
+   "title": "OpenAI math results reveal hundreds of new findings",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "off-niche general news rewrite"
+  },
+  {
+   "id": 1263,
+   "title": "Starlink India launch date: Latest updates and details",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "off-niche general news rewrite"
+  },
+  {
+   "id": 1228,
+   "title": "Flipkart IPO date unclear after redomicile to India",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "off-niche general news rewrite"
+  },
+  {
+   "id": 1240,
+   "title": "Meta Muse AI agent: What you need to know today",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "off-niche general news rewrite"
+  },
+  {
+   "id": 1236,
+   "title": "Gemini free plan October 9: Changes for users explained",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "off-niche general news rewrite"
+  },
+  {
+   "id": 1232,
+   "title": "Jio IPO date: expected to open on October 21, 2026",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "off-niche general news rewrite"
+  },
+  {
+   "id": 1212,
+   "title": "OnePlus 16 launch date in India expected for November 2026",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1189,
+   "title": "How to use OpenAI dots for enhanced productivity",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "off-niche general news rewrite"
+  },
+  {
+   "id": 1193,
+   "title": "Grok Bot vs OpenAI Dots: A straightforward comparison",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "off-niche general news rewrite"
+  },
+  {
+   "id": 1181,
+   "title": "GTA 6 PC release date: What we know so far",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "gaming news rewrite (off-niche)"
+  },
+  {
+   "id": 1185,
+   "title": "Grok dots: Clarifying the confusion between OpenAI and xAI",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "off-niche general news rewrite"
+  },
+  {
+   "id": 1170,
+   "title": "Apple Pay India launch marks new era for digital payments",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "off-niche general news rewrite"
+  },
+  {
+   "id": 1030,
+   "title": "Exoskeleton technology is transforming lives and industries",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "off-niche general news rewrite"
+  },
+  {
+   "id": 1014,
+   "title": "Apple HomePod launch set for October 13, new products expected",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 1022,
+   "title": "Autonomous robotic hand mimics Thing from The Addams Family",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "off-niche general news rewrite"
+  },
+  {
+   "id": 1026,
+   "title": "ChatGPT 6 release: What we know so far about Astra and Sol",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "off-niche general news rewrite"
+  },
+  {
+   "id": 962,
+   "title": "Apple event October 2026: What to expect on October 13",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 970,
+   "title": "Apple M6 chip: What to expect and release timeline",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 974,
+   "title": "Microsoft data center camouflage aims to blend with nature",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "off-niche general news rewrite"
+  },
+  {
+   "id": 806,
+   "title": "Claude vs ChatGPT which is better for freelancers and creators?",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "off-niche general news rewrite"
+  },
+  {
+   "id": 810,
+   "title": "How to create MCP server and provide freelance services",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "off-niche general news rewrite"
+  },
+  {
+   "id": 814,
+   "title": "Make money with Claude Code: Freelance opportunities in India",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "off-niche general news rewrite"
+  },
+  {
+   "id": 802,
+   "title": "How to use Claude AI for small business effectively",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "off-niche general news rewrite"
+  },
+  {
+   "id": 778,
+   "title": "Discover the best claude plugins for freelancers in India",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "off-niche general news rewrite"
+  },
+  {
+   "id": 782,
+   "title": "Best MCP servers for Claude Code to enhance productivity",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "off-niche general news rewrite"
+  },
+  {
+   "id": 786,
+   "title": "How to make money with Claude AI in 2026: Real ways",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "off-niche general news rewrite"
+  },
+  {
+   "id": 790,
+   "title": "How to install claude plugins in Claude Code easily",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "off-niche general news rewrite"
+  },
+  {
+   "id": 798,
+   "title": "Discover the best claude skills for professionals in 2026",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "off-niche general news rewrite"
+  },
+  {
+   "id": 754,
+   "title": "Xbox gaming future: Microsoft reassures fans amid layoffs",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "gaming news rewrite (off-niche)"
+  },
+  {
+   "id": 746,
+   "title": "NVIDIA RTX 60 delay could change GPU market in India",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 734,
+   "title": "OpenAI new features include app-like interfaces and GPT-6",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "off-niche general news rewrite"
+  },
+  {
+   "id": 726,
+   "title": "PlayStation 5 Pro release details and updates on features",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "gaming news rewrite (off-niche)"
+  },
+  {
+   "id": 714,
+   "title": "OpenAI dots: A new personal AI assistant launched",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "off-niche general news rewrite"
+  },
+  {
+   "id": 722,
+   "title": "DLSS 4.5 for Radeon: New mod hits Radeon RX 9000 GPUs",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 718,
+   "title": "Nvidia RTX 5070 popularity surges among Steam users",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "gaming news rewrite (off-niche)"
+  },
+  {
+   "id": 710,
+   "title": "Google Gemini 4 announced as most advanced AI model yet",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "off-niche general news rewrite"
+  },
+  {
+   "id": 690,
+   "title": "Motorola Edge 70 Neo launch date in India confirmed soon",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "speculation / rumour / launch-news rewrite"
+  },
+  {
+   "id": 633,
+   "title": "Oppo F35 Pro 5G India Launch: What to Expect",
+   "previous_status": "publish",
+   "verdict": "DELETE",
+   "reason": "speculation / rumour / launch-news rewrite"
+  }
+ ],
+ "failed": []
+}
