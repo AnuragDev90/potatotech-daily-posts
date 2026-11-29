@@ -24,6 +24,9 @@ const NO_SCHEDULE = process.argv.includes('--no-schedule') || process.env.DRAFT_
 const DISCOVER_ONLY = process.argv.includes('--discover-only');
 const { WORDPRESS_SITE, WORDPRESS_USERNAME, WORDPRESS_PASSWORD } = process.env;
 const ai = require('./ai-client');
+const { pathToFileURL } = require('url');
+let GATE = null; // audit/content-gate.mjs (ESM): shared quality rules from the AdSense cleanup handoff
+const blockedTopic = kw => GATE.CONFIG.offNicheRe.test(kw) || GATE.CONFIG.gamingNewsRe.test(kw) || GATE.CONFIG.rumourTitleRe.test(kw);
 const WP = `${WORDPRESS_SITE}/wp-json/wp/v2`;
 const AUTH = { Authorization: 'Basic ' + Buffer.from(`${WORDPRESS_USERNAME}:${WORDPRESS_PASSWORD}`).toString('base64') };
 const log = m => console.log(`[${new Date().toISOString().slice(11, 19)}] ${m}`);
@@ -40,8 +43,6 @@ const DESKS = {
     queries: ['Google Pixel', 'Android 17 update', 'One UI update Samsung Galaxy', 'Android news new feature', 'Pixel India price launch'] },
   gpu: { niche: 'gpu', label: 'graphics cards and PC hardware: Nvidia GeForce RTX, AMD Radeon, Intel Arc, CPUs, prices and launches',
     queries: ['Nvidia GeForce RTX', 'AMD Radeon GPU', 'Intel Arc graphics card', 'graphics card price India', 'AMD Ryzen Intel Core launch'] },
-  gaming: { niche: 'gaming', label: 'video games and gaming hardware: PlayStation, Xbox, Nintendo, Steam, mobile gaming and BGMI in India',
-    queries: ['video game news', 'PlayStation 5 Xbox news', 'Nintendo Switch 2', 'Steam PC gaming', 'BGMI India', 'GTA 6'] },
   tech: { niche: 'tech', label: 'Tesla, electric vehicles, AI tools and general consumer tech (gadgets, laptops, chips, software); prefer stories with an India angle',
     queries: ['Tesla', 'Tesla India', 'electric vehicle India launch', 'new gadget launch India', 'laptop launch India', 'ChatGPT Gemini AI new feature', 'tech India'] },
   offers: { niche: 'amazonsale', label: 'shopping sales and phone/gadget offers in India (Amazon, Flipkart, bank offers, festive sales)',
@@ -85,13 +86,13 @@ async function discover(desk, want, titles) {
   const list = heads.slice(0, 90).map((h, i) => `${i}. ${h.title} (${h.source}, ${h.date})`).join('\n');
   const out = await chat([
     { role: 'system', content: 'You are an editor choosing article topics from news headlines for an Indian tech blog.' },
-    { role: 'user', content: `Desk: ${DESKS[desk].label}.\nGroup headlines about the SAME specific story or product and propose up to ${want + 6} distinct topics, strongest first (biggest, most searched, useful to readers in India).\nHARD RULES: no politics, crime, celebrity, sports, lawsuits or sensitive health; nothing about named private individuals; every topic needs a genuine India angle (price, availability, offers) or a clear tech angle. Each topic needs at least 4 headlines from at least 2 different outlets. Do not repeat anything already on the site: ${JSON.stringify(titles.slice(0, 250))}${DEMAND.length ? `
+    { role: 'user', content: `Desk: ${DESKS[desk].label}.\nGroup headlines about the SAME specific story or product and propose up to ${want + 6} distinct topics, strongest first (biggest, most searched, useful to readers in India).\nHARD RULES: only CONFIRMED news, official India launches and prices, deals, and buyer-useful topics. NO rumours, leaks, "what to expect", unreleased or delayed products, price-hike speculation, gaming news, or AI-company, telecom, payments and finance news. No politics, crime, celebrity, sports, lawsuits or sensitive health; nothing about named private individuals; every topic needs a genuine India angle (price, availability, offers) or a clear tech angle. Each topic needs at least 4 headlines from at least 2 different outlets. Do not repeat anything already on the site: ${JSON.stringify(titles.slice(0, 250))}${DEMAND.length ? `
 Search Console shows readers already find the site for these queries; when a headline group is close to one of them it is a good topic (extend, do not duplicate): ${JSON.stringify(DEMAND.slice(0, 25))}` : ''}\n\n${list}\n\nReturn JSON {"topics":[{"keyword":"2-5 lowercase words an Indian reader would search","niche":"${desk === 'offers' ? 'flipkart or amazonsale' : DESKS[desk].niche}","headline_ids":[...],"angle":"2-3 sentences: what the reader needs to know, and which claims are leaks or unconfirmed"}]}` }
   ]);
   return (out.topics || []).map(t => {
     const hs = [...new Set(t.headline_ids || [])].map(i => heads[i]).filter(Boolean).slice(0, 8);
     return { t, hs, outlets: new Set(hs.map(h => h.source)).size };
-  }).filter(x => x.t.keyword && x.hs.length >= 4 && x.outlets >= 2).filter(x => { // skip stories the site already covers (the pipeline would reject them later anyway)
+  }).filter(x => x.t.keyword && x.hs.length >= 4 && x.outlets >= 2).filter(x => { const b = blockedTopic(String(x.t.keyword)); if (b) log(`  gate: skipping off-niche/rumour topic "${x.t.keyword}"`); return !b; }).filter(x => { // skip stories the site already covers (the pipeline would reject them later anyway)
     const kw = tokens(x.t.keyword); if (kw.size < 2) return true;
     return !titles.some(t => { const tt = tokens(t); return [...kw].filter(w => tt.has(w)).length >= Math.ceil(kw.size * 0.75); });
   }).slice(0, want).map(({ t, hs }) => ({
@@ -130,6 +131,7 @@ async function makeSlots(n) {
 async function main() {
   if (fs.existsSync(path.join(ROOT, 'reports', `${today}.md`)) && !process.argv.includes('--force') && !DISCOVER_ONLY) { log(`reports/${today}.md already exists: today's run is done, skipping (use --force to run again)`); return; }
   for (const k of ['UNSPLASH_ACCESS_KEY', 'WORDPRESS_SITE', 'WORDPRESS_USERNAME', 'WORDPRESS_PASSWORD']) if (!process.env[k]) throw new Error(`${k} is not set`);
+  GATE = await import(pathToFileURL(path.join(ROOT, 'audit', 'content-gate.mjs')).href);
   const todays = pickDesks(COUNT);
   log(`Plan: ${COUNT} posts, desks today: ${todays.join(', ')}; gate: score >= ${MIN_SCORE}, ${MIN_WORDS}+ words, YouTube embed`);
   const titles = await existingTitles();
@@ -163,6 +165,11 @@ async function main() {
   if (DISCOVER_ONLY) return;
   if (!topics.length) throw new Error('no usable topics found today');
 
+  const istMidnightUtc = Date.parse(today + 'T00:00:00Z') - 330 * 60000;
+  let postsToday = 0;
+  try { postsToday = (await axios.get(`${WP}/posts`, { params: { status: 'publish,future', per_page: 50, orderby: 'date', order: 'desc', _fields: 'date_gmt' }, headers: AUTH, timeout: 30000 })).data.filter(p => Date.parse(p.date_gmt + 'Z') >= istMidnightUtc).length; } catch { /* unknown: treat as 0 */ }
+  log(`Posts already published or scheduled today: ${postsToday} (cap ${GATE.CONFIG.maxPostsPerDay})`);
+
   const resultsFile = path.join(ROOT, 'multi_niche_results.json');
   try { fs.unlinkSync(resultsFile); } catch { /* none */ }
   run('pipeline-multi-niche.js', [`--topics-file=${topicsFile}`, '--depth=deep', '--status=draft']);
@@ -186,7 +193,8 @@ async function main() {
       if (a.words < MIN_WORDS) problems.push(`only ${a.words} words`);
     }
     try {
-      const html = (await axios.get(`${WP}/posts/${r.post_id}?context=edit`, { headers: AUTH, timeout: 30000 })).data.content.raw;
+      const post = (await axios.get(`${WP}/posts/${r.post_id}?context=edit`, { headers: AUTH, timeout: 30000 })).data, html = post.content.raw;
+      for (const f of GATE.prePublishChecks({ title: String(post.title.raw), html, publishedAt: new Date().toISOString(), postsToday })) problems.push(`gate: ${f}`); // failures keep it a draft
       if (!/youtube(-nocookie)?\.com\/embed/i.test(html)) problems.push('no YouTube embed');
       if (/undefined|\[object |NaN/.test(html.replace(/<script[\s\S]*?<\/script>/g, ''))) problems.push('placeholder text in body');
       // every price in the post must appear in the headlines of at least 2 different outlets, otherwise it is held for a human check
@@ -201,7 +209,8 @@ async function main() {
 
   const latestOf = r => (topics.find(t => t.keyword === r.keyword) || {}).latest || 0;
   const ok = rows.filter(r => !r.problems.length).sort((a, b) => latestOf(b) - latestOf(a)); // freshest story gets the earliest slot
-  for (const extra of ok.splice(COUNT)) extra.problems.push(`spare: already have ${COUNT} posts scheduled today`);
+  const room = Math.max(0, Math.min(COUNT, GATE.CONFIG.maxPostsPerDay - postsToday));
+  for (const extra of ok.splice(room)) extra.problems.push(`spare: daily cap (${GATE.CONFIG.maxPostsPerDay}) reached or already have ${COUNT} posts scheduled today`);
   if (!NO_SCHEDULE && ok.length) {
     const slots = await makeSlots(ok.length);
     for (let i = 0; i < ok.length; i++) {
