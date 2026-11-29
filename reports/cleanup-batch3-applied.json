@@ -1,0 +1,125 @@
+{
+ "at": "2026-11-29T16:47:16.977Z",
+ "undo": "POST /wp-json/wp/v2/posts/<id> {\"status\":\"publish\"} for each id",
+ "done": [
+  {
+   "id": 1696,
+   "title": "Best smartphones under 20000 to buy during Amazon sale",
+   "previous_status": "publish",
+   "reason": "sale/event post — update with live prices or delete"
+  },
+  {
+   "id": 1758,
+   "title": "Apple iPhone Diwali deals: Big discounts on top models",
+   "previous_status": "publish",
+   "reason": "sale/event post — update with live prices or delete"
+  },
+  {
+   "id": 1704,
+   "title": "iPhone 17 discounts during Flipkart Big Bang Diwali Sale",
+   "previous_status": "publish",
+   "reason": "sale/event post — update with live prices or delete"
+  },
+  {
+   "id": 1791,
+   "title": "Lava Diwali Sale smartphone offers reveal exciting discounts",
+   "previous_status": "publish",
+   "reason": "sale/event post — update with live prices or delete"
+  },
+  {
+   "id": 1815,
+   "title": "Apple India festive offers: Discounts on iPhone 17 Pro",
+   "previous_status": "publish",
+   "reason": "sale/event post — update with live prices or delete"
+  },
+  {
+   "id": 1700,
+   "title": "Flipkart Big Bang Diwali Sale starts October 28 with deals",
+   "previous_status": "publish",
+   "reason": "sale/event post — update with live prices or delete"
+  },
+  {
+   "id": 1458,
+   "title": "Amazon Great Indian Festival deals on tech and home essentials",
+   "previous_status": "publish",
+   "reason": "sale/event post — update with live prices or delete"
+  },
+  {
+   "id": 1470,
+   "title": "Google Pixel 11 price drop: Huge discounts during Diwali Sale",
+   "previous_status": "publish",
+   "reason": "sale/event post — update with live prices or delete"
+  },
+  {
+   "id": 1569,
+   "title": "Tesla discounts India: Festive season offers on Model Y",
+   "previous_status": "publish",
+   "reason": "sale/event post — update with live prices or delete"
+  },
+  {
+   "id": 1565,
+   "title": "Realme P4 series deals during Flipkart Big Billion Days Sale",
+   "previous_status": "publish",
+   "reason": "sale/event post — update with live prices or delete"
+  },
+  {
+   "id": 1541,
+   "title": "Amazon Great Indian Festival offers surge in home upgrades",
+   "previous_status": "publish",
+   "reason": "sale/event post — update with live prices or delete"
+  },
+  {
+   "id": 1376,
+   "title": "OnePlus Diwali sale 2026: Best prices and top deals",
+   "previous_status": "publish",
+   "reason": "sale/event post — update with live prices or delete"
+  },
+  {
+   "id": 1224,
+   "title": "Flipkart Big Billion Days 2026 date announced for October 9",
+   "previous_status": "publish",
+   "reason": "sale/event post — update with live prices or delete"
+  },
+  {
+   "id": 1147,
+   "title": "Flipkart Big Billion Days 2026 iPhone price reveals and offers",
+   "previous_status": "publish",
+   "reason": "sale/event post — update with live prices or delete"
+  },
+  {
+   "id": 1159,
+   "title": "Best phone to buy during Amazon sale this festive season",
+   "previous_status": "publish",
+   "reason": "sale/event post — update with live prices or delete"
+  },
+  {
+   "id": 1155,
+   "title": "Amazon Great Indian Festival 2026 date and sale details",
+   "previous_status": "publish",
+   "reason": "sale/event post — update with live prices or delete"
+  },
+  {
+   "id": 1151,
+   "title": "Flipkart Big Billion Days mobile offers: brand-by-brand roundup",
+   "previous_status": "publish",
+   "reason": "sale/event post — update with live prices or delete"
+  },
+  {
+   "id": 663,
+   "title": "Poco X8 Pro Max price in India revealed during Flipkart sale",
+   "previous_status": "publish",
+   "reason": "sale/event post — update with live prices or delete"
+  }
+ ],
+ "skipped": [
+  {
+   "id": 1836,
+   "status": "draft"
+  },
+  {
+   "id": 1842,
+   "status": "draft"
+  }
+ ],
+ "failed": []
+}
