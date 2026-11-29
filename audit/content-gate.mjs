@@ -4,7 +4,7 @@
 // Zero dependencies. Node 18+.
 
 export const CONFIG = {
-  minWords: 900,
+  minWords: 1200,
   maxSpeculationPer1000: 6,      // may/could/expected/rumour/leak/reportedly... per 1000 words
   minInrMentionsForPriceArticle: 5,
   minTablesForPriceArticle: 1,
