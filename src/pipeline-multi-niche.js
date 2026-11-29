@@ -346,7 +346,7 @@ Write at least ${words} words (aim for ${Math.round(words * 1.15)}). Markdown on
   const specific = {
     intro: `Write the introduction. Open with the actual news or the reader's real situation, not a generic scene-setter. Use the exact phrase "${keyword}" within the first two sentences. Say plainly what this article covers. No lists.`,
     body: `Write the body section for the H2 "${heading}". Be specific and useful: real trade-offs, who it matters to, what to check, what is still unconfirmed. Use a short bullet list or one H3 only if it genuinely helps.`,
-    conclusion: `Write the closing section: your honest take in 2-3 sentences (who should care, buy or wait), then one natural line inviting comments. No new facts, no "in conclusion".`
+    conclusion: `Write the "Our take" section: a concrete recommendation for Indian buyers in 3-4 sentences. Say who should buy, who should skip and who should wait, and why, using only the reasons and figures already in the reporting. Do not claim hands-on testing. No new facts, no "in conclusion".`
   }[kind];
   const text = await chat([sysMsg(), { role: 'user', content: `${common}\n\n${specific}` }], { maxTokens: 1000, temperature: 0.85 });
   const lines = text.split('\n'); // the model sometimes repeats the heading as the first line
@@ -453,7 +453,7 @@ function buildHtml({ meta, intro, bodies, faq, conclusion, related, photo, affil
   });
   parts.push('<h2>Frequently Asked Questions</h2>');
   faq.forEach(f => parts.push(`<h3>${esc(f.question)}</h3>`, `<p>${esc(f.answer)}</p>`));
-  parts.push('<h2>Conclusion</h2>', mdToHtml(conclusion));
+  parts.push('<h2>Our take</h2>', mdToHtml(conclusion));
   if (affs.length) parts.push(`<p>${linkAll(a => `See ${esc(a.term)} deals on Amazon.in`)} (prices and offers change often, so check before you buy).</p>`);
   parts.push(channelVideos.length ? yt.channelBlockHtml(channelVideos) : yt.ctaHtml()); // no topic match: embed the channel's top video + Short; channel link always present
   if (related.length) parts.push('<h2>Related reading</h2>', '<ul>' + related.map(p => `<li><a href="${esc(p.link)}">${esc(p.title)}</a></li>`).join('') + '</ul>');
