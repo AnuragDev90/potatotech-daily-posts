@@ -26,6 +26,23 @@ const { WORDPRESS_SITE, WORDPRESS_USERNAME, WORDPRESS_PASSWORD, UNSPLASH_ACCESS_
 const { chat, USAGE, sleep, PROVIDER } = require('./ai-client');
 const { voiceBlock } = require('./voice');
 const { findCommonsPhotos } = require('./commons-images');
+
+// Author box shown at the end of every post. It links to the About Anurag page only once that page is published (no dead link while it is a draft).
+const AUTHOR = { url: null, image: process.env.AUTHOR_IMAGE || 'https://potatotech.in/wp-content/uploads/2026/11/anurag-founder-potato-tech.png' };
+const YT_CHANNEL = process.env.YOUTUBE_CHANNEL_URL || 'https://www.youtube.com/@potatotechi';
+async function initAuthor() {
+  try {
+    const r = await axios.get(`${WORDPRESS_SITE}/wp-json/wp/v2/pages`, { params: { slug: 'about-anurag', status: 'publish', _fields: 'link' }, timeout: 20000 });
+    AUTHOR.url = r.data[0]?.link || null;
+  } catch { AUTHOR.url = null; }
+}
+function authorBoxHtml() {
+  const e = x => String(x).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
+  const name = AUTHOR.url ? `<a href="${e(AUTHOR.url)}"><strong>Anurag</strong></a>` : '<strong>Anurag</strong>';
+  return `<div class="author-box" style="display:flex;gap:16px;align-items:center;margin:32px 0;padding:16px;border:1px solid rgba(128,128,128,.3);border-radius:12px">` +
+    `<img src="${e(AUTHOR.image)}" alt="Anurag, founder of Potato Tech" width="88" height="88" loading="lazy" style="width:88px;height:88px;border-radius:50%;object-fit:cover;flex:none"/>` +
+    `<p style="margin:0">Written by ${name}, founder of Potato Tech. He makes tech videos in India on the <a href="${e(YT_CHANNEL)}" rel="me noopener">@potatotechi YouTube channel</a> and covers iPhones, Android phones, MacBooks, graphics cards and games with an India-first view of price and availability.${AUTHOR.url ? ` <a href="${e(AUTHOR.url)}">About Anurag</a>` : ''}</p></div>`;
+}
 const WP = `${WORDPRESS_SITE}/wp-json/wp/v2`;
 const WP_AUTH = { Authorization: 'Basic ' + Buffer.from(`${WORDPRESS_USERNAME}:${WORDPRESS_PASSWORD}`).toString('base64') };
 const ROOT = path.join(__dirname, '..');
@@ -440,6 +457,7 @@ function buildHtml({ meta, intro, bodies, faq, conclusion, related, photo, affil
   if (affs.length) parts.push(`<p>${linkAll(a => `See ${esc(a.term)} deals on Amazon.in`)} (prices and offers change often, so check before you buy).</p>`);
   parts.push(channelVideos.length ? yt.channelBlockHtml(channelVideos) : yt.ctaHtml()); // no topic match: embed the channel's top video + Short; channel link always present
   if (related.length) parts.push('<h2>Related reading</h2>', '<ul>' + related.map(p => `<li><a href="${esc(p.link)}">${esc(p.title)}</a></li>`).join('') + '</ul>');
+  parts.push(authorBoxHtml());
   if (sources) parts.push(sources);
   if (photo?.credit_html) parts.push(`<p><em>${photo.credit_html}</em></p>`);
   else if (photo) parts.push(`<p><em>Featured photo by <a href="${esc(photo.user_url)}?utm_source=potatotech&utm_medium=referral">${esc(photo.user)}</a> on <a href="https://unsplash.com/?utm_source=potatotech&utm_medium=referral">Unsplash</a></em></p>`);
@@ -532,6 +550,7 @@ async function main() {
   const total = [...Object.values(MIX), ...Object.values(EVERGREEN)].reduce((a, b) => a + b, 0);
   console.log(`\nMulti-niche pipeline: ${total} articles (${Object.entries(MIX).map(([k, v]) => `${k}:${v}`).join(', ')}) | status=${STATUS}${DRY_RUN ? ' | DRY RUN (nothing sent to WordPress)' : ''} | ai=${PROVIDER}/${require('./ai-client').MODEL} | images=Wikimedia Commons (real photos, credited) then Unsplash\n`);
   for (const k of ['UNSPLASH_ACCESS_KEY', 'WORDPRESS_SITE', 'WORDPRESS_USERNAME', 'WORDPRESS_PASSWORD']) if (!process.env[k]) throw new Error(`${k} missing in .env`);
+  await initAuthor();
   for (const k of [...Object.keys(MIX), ...Object.keys(EVERGREEN)]) if (!NICHES[k]) throw new Error(`unknown niche "${k}" (use ai, gpu, gaming)`);
 
   const registry = loadRegistry();
@@ -659,7 +678,7 @@ async function main() {
             meta, faq, url: post.data.link, imageUrl: media.source_url, category: cat,
             site: WORDPRESS_SITE, siteName: process.env.SITE_NAME || 'Potato Tech', product: null, datePublished: new Date().toISOString()
           });
-          schema['@graph'][0].author = { '@type': 'Person', name: 'Anurag', url: `${WORDPRESS_SITE}/about-potato-tech/` }; // named author (E-E-A-T)
+          schema['@graph'][0].author = { '@type': 'Person', name: 'Anurag', ...(AUTHOR.url ? { url: AUTHOR.url } : {}), image: AUTHOR.image, sameAs: [YT_CHANNEL] }; // named author (E-E-A-T)
           if (videos.length || channelVideos.length) schema['@graph'].push(...yt.videoSchema([...videos, ...channelVideos]));
           await axios.post(`${WP}/posts/${post.data.id}`, { content: buildHtml({ ...baseArgs, figure, schema }) }, { headers: WP_AUTH, timeout: 60000 });
           Object.assign(row, { status: post.data.status, post_id: post.data.id, link: post.data.link, media_id: media.id });
